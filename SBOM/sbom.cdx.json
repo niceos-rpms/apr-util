@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://apr.apache.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND (Beerware AND LicenseRef-Fedora-Public-Domain AND OLDAP-2.7 AND BSD-4.3RENO)"
+          }
+        }
+      ],
+      "name": "apr-util",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "apr-util"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e58853736903bf7a628b2cb0edf9522d0eed70c596e3685d086e612231e8e43f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "be5e8d788904ec69206af64a78233802af38a20d37a03813dcc71f2620c37ec5"
+        }
+      ],
+      "purl": "pkg:rpm/apr-util@1.6.3-1",
+      "type": "library",
+      "version": "1.6.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a41076e3710746326c3945042994ad9a4fcac0ce0277dd8fea076fec3c9772b5"
+        }
+      ],
+      "name": "apr-util-1.6.3.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "apr-util-1.6.3.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://apr.apache.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND (Beerware AND LicenseRef-Fedora-Public-Domain AND OLDAP-2.7 AND BSD-4.3RENO)"
+          }
+        }
+      ],
+      "name": "apr-util",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "apr-util"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.6.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e58853736903bf7a628b2cb0edf9522d0eed70c596e3685d086e612231e8e43f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "be5e8d788904ec69206af64a78233802af38a20d37a03813dcc71f2620c37ec5"
+        }
+      ],
+      "purl": "pkg:rpm/apr-util@1.6.3-1",
+      "type": "library",
+      "version": "1.6.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

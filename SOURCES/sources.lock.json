@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "apr-util-1.6.3.tar.bz2",
+      "gost12": "a436745ad6067ce82adc1e738f3e71297c2f5b34755f32f82124e84ec7d9cdcf",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "apr-util-1.6.3.tar.bz2",
+      "remote_url": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2",
+      "sha256": "a41076e3710746326c3945042994ad9a4fcac0ce0277dd8fea076fec3c9772b5",
+      "size": 432692,
+      "token": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2",
+      "wanted": "apr-util-1.6.3.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "apr-util",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.6.3-1",
+    "name": "apr-util",
+    "release": "1",
+    "version": "1.6.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "apr-util.spec",
+    "gost12": "646a3dd55cd1ccb27e678097cede71673dfa6f618356783c97fafc5e46019ae4",
+    "preprocessed_sha256": "62cf36882b0b16f6b3b605e6b58e867785692e4adda1f4955c643d82a0402712",
+    "sha256": "e58853736903bf7a628b2cb0edf9522d0eed70c596e3685d086e612231e8e43f"
+  }
+}

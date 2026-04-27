@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:apr-util:apr-util:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "apr-devel",
+      "expat-devel",
+      "gcc",
+      "make",
+      "nss-devel",
+      "openldap-devel",
+      "openssl-devel",
+      "postgresql16-devel",
+      "sqlite-devel",
+      "unixODBC-devel"
+    ],
+    "Requires": [
+      "apr",
+      "apr-devel",
+      "apr-util = 1.6.3-1",
+      "expat",
+      "expat-devel",
+      "nss",
+      "openldap",
+      "openssl-libs",
+      "postgresql16-libs",
+      "sqlite",
+      "unixODBC",
+      "util-linux-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/apr-util@1.6.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "be5e8d788904ec69206af64a78233802af38a20d37a03813dcc71f2620c37ec5",
+  "metadata_format": 2,
+  "package_dir": "apr-util",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/apr-util.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "apr-util-1.6.3.tar.bz2",
+        "gost12": "a436745ad6067ce82adc1e738f3e71297c2f5b34755f32f82124e84ec7d9cdcf",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "apr-util-1.6.3.tar.bz2",
+        "remote_url": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2",
+        "sha256": "a41076e3710746326c3945042994ad9a4fcac0ce0277dd8fea076fec3c9772b5",
+        "size": 432692,
+        "token": "https://archive.apache.org/dist/apr/apr-util-1.6.3.tar.bz2",
+        "wanted": "apr-util-1.6.3.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.6.3-1",
+    "gost12": "646a3dd55cd1ccb27e678097cede71673dfa6f618356783c97fafc5e46019ae4",
+    "license": "Apache-2.0 AND (Beerware AND LicenseRef-Fedora-Public-Domain AND OLDAP-2.7 AND BSD-4.3RENO)",
+    "name_tag": "apr-util",
+    "preprocessed_sha256": "62cf36882b0b16f6b3b605e6b58e867785692e4adda1f4955c643d82a0402712",
+    "release": "1",
+    "sha256": "e58853736903bf7a628b2cb0edf9522d0eed70c596e3685d086e612231e8e43f",
+    "summary": "Apache Portable Runtime utilities library",
+    "url": "https://apr.apache.org",
+    "version": "1.6.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "apr.apache.org",
+      "archive.apache.org"
+    ]
+  }
+}
